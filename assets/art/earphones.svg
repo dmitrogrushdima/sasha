@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 350">
+  <view id="compact" viewBox="0 360 320 116"/>
+  <view id="bud-left" viewBox="700 0 64 128"/>
+  <view id="bud-right" viewBox="800 0 64 128"/>
+  <view id="plug" viewBox="900 0 24 50"/>
+  <defs>
+    <linearGradient id="plastic">
+      <stop stop-color="#87828a"/><stop offset=".13" stop-color="#cbc7c8"/>
+      <stop offset=".38" stop-color="#fffdf3"/><stop offset=".59" stop-color="#f8f6f1"/>
+      <stop offset=".86" stop-color="#c1babb"/><stop offset="1" stop-color="#89838b"/>
+    </linearGradient>
+    <linearGradient id="silver" x2=".95" y2=".65">
+      <stop stop-color="#737382"/><stop offset=".17" stop-color="#fff"/>
+      <stop offset=".27" stop-color="#dad8d9"/><stop offset=".51" stop-color="#878795"/>
+      <stop offset=".79" stop-color="#fffdf4"/><stop offset="1" stop-color="#6c656a"/>
+    </linearGradient>
+    <radialGradient id="shell" cx=".35" cy=".2" r=".84">
+      <stop stop-color="#fff"/><stop offset=".45" stop-color="#eeeae7"/>
+      <stop offset=".72" stop-color="#d5cdca"/><stop offset=".92" stop-color="#a8a2a3"/>
+      <stop offset="1" stop-color="#797581"/>
+    </radialGradient>
+    <radialGradient id="speaker" cx=".55" cy=".8" r=".85">
+      <stop stop-color="#54505a"/><stop offset=".7" stop-color="#2a2933"/><stop offset="1" stop-color="#0d0e18"/>
+    </radialGradient>
+    <pattern id="holes" patternUnits="userSpaceOnUse" width="3" height="3" patternTransform="rotate(25)">
+      <circle cx="1" cy="1" r=".86" fill="#14111b"/><path d="M.2 1.65q.9.9 1.6 0" stroke="#cfc8c4" opacity=".53" stroke-width=".35" fill="none"/>
+    </pattern>
+    <filter id="shade" x="-25%" y="-35%" width="150%" height="180%">
+      <feDropShadow dx="2" dy="5" stdDeviation="3.3" flood-color="#080216" flood-opacity=".56"/>
+      <feDropShadow dx=".8" dy="1.6" stdDeviation="1.2" flood-color="#100919" flood-opacity=".48"/>
+    </filter>
+    <g id="stem">
+      <path d="M-5 60h10l-1.6 29h-6.8z" fill="url(#plastic)" stroke="#776e73" stroke-width=".5"/>
+      <path d="M-7 11h14v54q-6 2-14 0Z" fill="url(#plastic)" stroke="#b1aaab" stroke-width=".6"/>
+      <path d="M-7 63q7 2 14 0" fill="none" stroke="#a9a4a4"/>
+      <path d="M-7 64q7 2 14 0" fill="none" stroke="#fff" opacity=".65"/>
+    </g>
+    <g id="left">
+      <use href="#stem"/>
+      <path d="M-7 36Q-8 26-18 17C-33 2-26-23-8-27 21-33 32-10 21 17 18 24 7 28 7 39" fill="url(#shell)"/>
+      <ellipse cx="-4" cy="-2" rx="23.5" ry="27.8" transform="rotate(-17)" fill="url(#silver)" stroke="#b8b2ae" stroke-width=".6"/>
+      <ellipse cx="-5" cy="-3" rx="21.4" ry="25.6" transform="rotate(-17)" fill="#f3f0e9"/>
+      <g transform="translate(-6 -2) rotate(-17)">
+        <ellipse rx="15.3" ry="18.9" fill="#767481"/>
+        <ellipse rx="14.8" ry="18" fill="url(#speaker)"/>
+        <ellipse rx="14.8" ry="18" fill="url(#holes)"/>
+        <path d="M-13 13C-17 8-20-5-12-15" stroke="#fff" fill="none" stroke-width="1.4"/>
+      </g>
+      <path d="M-1.5 46v7H2" fill="none" stroke="#81808b" stroke-width="1.3"/>
+    </g>
+    <g id="right">
+      <use href="#stem"/>
+      <ellipse cx="4" cy="-4" rx="24.8" ry="27" fill="url(#silver)"/>
+      <path d="M-6.7 38C-7 25-23 23-26 4-29-12-17-33 3-30 27-26 33 0 15 21 9 28 7 31 7 38" fill="url(#shell)"/>
+      <path d="M-22-9C-19-20-11-25 0-26" fill="none" stroke="#fff" stroke-width="2.7" opacity=".86" stroke-linecap="round"/>
+      <path d="M-22 8c0-25 23-25 28-7l1 39H-7v-8" fill="url(#plastic)" opacity=".34"/>
+      <path d="M-13-6q7-3 15-1" stroke="#fffcf4" stroke-linecap="round" stroke-width="4.3" fill="none"/>
+      <path d="M-13-7q7-3 15-1" stroke="#373541" stroke-linecap="round" stroke-width="3.7" fill="none"/>
+      <path d="M14-12c3 2 5 7 4 11" stroke="#393640" stroke-linecap="round" stroke-width="3.4" fill="none"/>
+      <path d="M-2 53v-7h2c3 0 3 4 0 4h-2m2 0 2.4 3" fill="none" stroke="#81808b" stroke-width="1.2"/>
+    </g>
+    <g id="jack">
+      <rect x="-7" y="23" width="14" height="25" rx="3" fill="url(#plastic)"/>
+      <rect x="-11" y="1" width="22" height="32" rx="4" fill="url(#plastic)" stroke="#908d99" stroke-width=".65"/>
+      <path d="M-11 12h22m-22 3h22" stroke="#b9b2b1" fill="none"/>
+      <path d="M-6 36h12m-12 4h12m-12 4h12" stroke="#a8a1a0" fill="none"/>
+    </g>
+    <g id="wire" fill="none" stroke-linecap="round">
+      <path d="M131 134C160 186 84 217 118 262 155 313 281 239 294 194"/>
+      <path d="M206 130C181 184 215 198 294 194"/>
+      <path d="M294 194C307 256 361 322 460 266 505 240 535 212 527 174 522 146 478 138 461 178 447 136 391 142 388 184 384 246 467 252 516 301 554 339 628 351 628 281"/>
+    </g>
+    <g id="cord" stroke-linecap="round" fill="none">
+      <use href="#wire" stroke="#9993a1" stroke-width="5.6"/>
+      <use href="#wire" stroke="#e4ddd9" stroke-width="4" transform="translate(-.28 -.62)"/>
+      <use href="#wire" stroke="#fffdf4" stroke-width="1.5" transform="translate(-.8 -1.3)" opacity=".8"/>
+    </g>
+    <g id="split">
+      <rect x="-6" y="-13" width="12" height="29" rx="5" fill="url(#plastic)" stroke="#9e9497" stroke-width=".55"/>
+      <path d="M-6 6h12" stroke="#97919a"/>
+    </g>
+    <g id="short-wire" fill="none" stroke-linecap="round">
+      <path d="M22 80C15 104 67 114 82 90Q91 81 89 59M80 79Q98 98 110 82C122 65 96 53 89 59M89 59Q83 56 83 26"/>
+    </g>
+  </defs>
+  <use href="#left" transform="translate(732 34)"/>
+  <use href="#right" transform="translate(832 34)"/>
+  <use href="#jack" transform="translate(912 0)"/>
+  <g filter="url(#shade)">
+    <use href="#cord"/>
+    <use href="#split" transform="translate(294 194) rotate(-44)"/>
+    <use href="#left" transform="translate(90 56) rotate(-28)"/>
+    <use href="#right" transform="translate(238 48) rotate(21)"/>
+    <use href="#jack" transform="translate(628 235)"/>
+  </g>
+  <g transform="translate(0 360)" filter="url(#shade)">
+    <use href="#short-wire" stroke="#a9a1a7" stroke-width="3.5"/>
+    <use href="#short-wire" stroke="#f8f4ec" stroke-width="2.2" transform="translate(-.25 -.45)"/>
+    <use href="#jack" transform="translate(83 0) scale(.6)"/>
+    <use href="#left" transform="translate(24 34) scale(.55) rotate(3)"/>
+    <use href="#right" transform="translate(54 40) scale(.55) rotate(-35)"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 124">
+  <defs>
+    <radialGradient id="wool" cx=".32" cy=".23" r=".8">
+      <stop stop-color="#fa6960"/>
+      <stop offset=".39" stop-color="#d83b42"/>
+      <stop offset=".76" stop-color="#af1b30"/>
+      <stop offset="1" stop-color="#76182a"/>
+    </radialGradient>
+    <linearGradient id="ribbing">
+      <stop stop-color="#c19677"/>
+      <stop offset=".13" stop-color="#ffe1bb"/>
+      <stop offset=".45" stop-color="#fff1d4"/>
+      <stop offset=".76" stop-color="#ffdfb5"/>
+      <stop offset="1" stop-color="#ad7866"/>
+    </linearGradient>
+    <pattern id="knit" width="6" height="7" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#5f0e24" stroke-width="1.6" d="m0 0 3 6 3-6"/>
+      <path fill="none" stroke="#ffc7ac" stroke-width="1.5" d="m1 0 2.2 4.5"/>
+    </pattern>
+    <pattern id="ribs" width="6.5" height="7" patternUnits="userSpaceOnUse">
+      <path stroke="#81503e" stroke-opacity=".36" stroke-width="1.8" d="M0 0v7"/>
+      <path stroke="#fff9e6" stroke-opacity=".82" stroke-width="2.3" d="M2.5 0v7"/>
+    </pattern>
+    <path id="hand" d="M36 99C35 83 6 73 4 55 2 41 14 37 22 45l7 8V34C29 14 43 3 62 3 82 3 97 18 97 40c0 33-9 38-10 59Z"/>
+    <rect id="hem" x="28" y="92" width="66" height="27" rx="8"/>
+  </defs>
+  <use href="#hand" fill="url(#wool)" stroke="#761523" stroke-width="4"/>
+  <use href="#hand" fill="url(#knit)" opacity=".31"/>
+  <use href="#hand" fill="none" stroke="#ffbe9c" stroke-width="1.6"/>
+  <path fill="none" stroke="#ffb391" stroke-linecap="round" stroke-dasharray="3 4.5" stroke-width="1.7" d="M34 52V35C34 18 45 8 62 8 79 8 92 23 92 40"/>
+  <path fill="none" stroke="#6c1121" stroke-width="3" opacity=".46" stroke-linecap="round" d="m28 52 6 8M35 90Q60 85 88 90"/>
+  <g fill="#fff0ce" stroke="#ffd7a3" stroke-width=".9" transform="translate(62 52)">
+    <ellipse rx="4.5" ry="6.8" transform="translate(-16 -3) rotate(-27)"/>
+    <ellipse rx="4.7" ry="7.4" transform="translate(-6.4 -13) rotate(-10)"/>
+    <ellipse rx="4.7" ry="7.4" transform="translate(6.4 -13) rotate(10)"/>
+    <ellipse rx="4.5" ry="6.8" transform="translate(16 -3) rotate(27)"/>
+    <path d="M0-1C-6-1-8 4-12 9-18 17-12 23-6 20Q0 17 6 20C12 23 18 17 12 9 8 4 6-1 0-1Z"/>
+  </g>
+  <path fill="none" stroke="#ffd59d" stroke-width="3" d="m33 78 7 6 7-6 7 6 7-6 7 6 7-6 7 6 7-6"/>
+  <use href="#hem" fill="url(#ribbing)" stroke="#783b38" stroke-width="4"/>
+  <use href="#hem" fill="url(#ribs)" stroke="#ffe3bb" stroke-width="2"/>
+</svg>
